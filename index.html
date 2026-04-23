@@ -5,12 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AquaStyle – Léo Boulland | Plomberie & Carrelage</title>
   <meta name="description" content="AquaStyle – Spécialiste en plomberie, dépannage urgence, salle de bain clé en main et pose de carrelage à Chartainvilliers (28). Contactez Léo Boulland." />
+  <meta name="theme-color" content="#050d1a" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='32' fill='%23050d1a'/><path d='M32 10C32 10 16 27 16 38a16 16 0 0032 0C48 27 32 10 32 10z' fill='%2300b4d8'/><path d='M32 22C32 22 23 31 23 38a9 9 0 0018 0C41 31 32 22 32 22z' fill='white' opacity='.22'/></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+
+  <!-- ─── SCROLL PROGRESS ─── -->
+  <div class="scroll-progress" id="scrollProgress"></div>
 
   <!-- ─── NAVIGATION ─── -->
   <nav class="nav" id="nav">
@@ -22,6 +27,7 @@
       <ul class="nav__links">
         <li><a href="#services">Services</a></li>
         <li><a href="#why">Pourquoi nous</a></li>
+        <li><a href="#testimonials">Avis</a></li>
         <li><a href="#contact" class="nav__cta">Nous contacter</a></li>
       </ul>
       <button class="nav__burger" id="burger" aria-label="Menu">
@@ -232,6 +238,125 @@
     </div>
   </section>
 
+  <!-- ─── TESTIMONIALS ─── -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Ils nous font confiance</span>
+        <h2>Ce que disent nos <span class="gradient-text">clients</span></h2>
+        <p>Des vrais retours, de vrais chantiers, de vrais gens.</p>
+      </div>
+
+      <div class="testimonials__grid">
+
+        <div class="testi-card reveal" style="--delay:.05s">
+          <div class="testi-card__stars">★★★★★</div>
+          <p class="testi-card__text">"Léo est intervenu en moins de 2h pour une fuite importante. Efficace, propre et honnête sur le prix. Je recommande sans hésiter !"</p>
+          <div class="testi-card__author">
+            <div class="testi-card__avatar" style="--hue:200">M</div>
+            <div>
+              <strong>Marie L.</strong>
+              <span>Chartainvilliers · Dépannage urgence</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card testi-card--featured reveal" style="--delay:.1s">
+          <div class="testi-card__stars">★★★★★</div>
+          <p class="testi-card__text">"Salle de bain entièrement refaite : carrelage, douche à l'italienne, meuble vasque. Le résultat est magnifique. Léo a géré tout de A à Z, sans aucun stress de notre côté."</p>
+          <div class="testi-card__author">
+            <div class="testi-card__avatar" style="--hue:160">P</div>
+            <div>
+              <strong>Philippe &amp; Céline R.</strong>
+              <span>Maintenon · Salle de bain clé en main</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal" style="--delay:.15s">
+          <div class="testi-card__stars">★★★★★</div>
+          <p class="testi-card__text">"Pose de carrelage dans tout le rez-de-chaussée. Travail irréprochable, joints parfaits. Sérieux et ponctuel du début à la fin."</p>
+          <div class="testi-card__author">
+            <div class="testi-card__avatar" style="--hue:280">S</div>
+            <div>
+              <strong>Sophie D.</strong>
+              <span>Anet · Pose de carrelage</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal" style="--delay:.2s">
+          <div class="testi-card__stars">★★★★★</div>
+          <p class="testi-card__text">"Installation d'une nouvelle salle d'eau complète. Devis clair, délais respectés, finitions top. C'est rare de trouver un artisan aussi consciencieux."</p>
+          <div class="testi-card__author">
+            <div class="testi-card__avatar" style="--hue:30">J</div>
+            <div>
+              <strong>Jacques M.</strong>
+              <span>Dreux · Installation sanitaire</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="testimonials__cta reveal">
+        <div class="rating-badge">
+          <div class="rating-badge__stars">★★★★★</div>
+          <strong>5/5</strong>
+          <span>sur toutes nos interventions</span>
+        </div>
+        <a href="#contact" class="btn btn--primary">Rejoindre nos clients satisfaits</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── ZONE D'INTERVENTION ─── -->
+  <section class="zone">
+    <div class="container">
+      <div class="zone__inner reveal">
+        <div class="zone__left">
+          <span class="section-tag">Zone d'intervention</span>
+          <h3>Nous intervenons dans tout<br/><span class="gradient-text">l'Eure-et-Loir (28)</span></h3>
+          <p>Basés à Chartainvilliers, nous couvrons un rayon d'environ 40 km autour de notre siège.</p>
+          <ul class="zone__list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Chartainvilliers &amp; communes environnantes
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Maintenon · Anet · Nogent-le-Roi
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Dreux · Houdan · Épernon
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Chartres et agglomération
+            </li>
+          </ul>
+          <p class="zone__note">Hors zone ? Appelez-nous, on étudiera votre demande.</p>
+        </div>
+        <div class="zone__map">
+          <div class="map-placeholder">
+            <svg viewBox="0 0 120 120" fill="none">
+              <circle cx="60" cy="60" r="58" stroke="rgba(0,180,216,.2)" stroke-width="1" stroke-dasharray="4 4"/>
+              <circle cx="60" cy="60" r="40" stroke="rgba(0,180,216,.15)" stroke-width="1"/>
+              <circle cx="60" cy="60" r="22" stroke="rgba(0,180,216,.2)" stroke-width="1.5"/>
+              <circle cx="60" cy="60" r="6" fill="#00b4d8"/>
+              <circle cx="60" cy="60" r="12" fill="rgba(0,180,216,.2)"/>
+              <path d="M60 54 L60 34" stroke="rgba(0,180,216,.4)" stroke-width="1" stroke-dasharray="2 2"/>
+              <text x="62" y="30" fill="rgba(0,180,216,.6)" font-size="7" font-family="Inter,sans-serif">Chartainvilliers</text>
+            </svg>
+            <div class="map-pulse"></div>
+            <span>Rayon d'intervention ~40 km</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ─── CONTACT ─── -->
   <section class="contact" id="contact">
     <div class="container">
@@ -343,6 +468,12 @@
 
   <!-- Toast notification -->
   <div class="toast" id="toast"></div>
+
+  <!-- Floating call button (mobile) -->
+  <a href="tel:0779881859" class="fab-call" id="fabCall" aria-label="Appeler Léo Boulland">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11.5 19.79 19.79 0 01.12 2.82 2 2 0 012.1 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.18 8.9a16 16 0 006.93 6.93l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+    <span class="fab-call__ripple"></span>
+  </a>
 
   <script src="js/main.js"></script>
 </body>

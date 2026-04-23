@@ -1,9 +1,22 @@
 'use strict';
 
-/* ── Navbar scroll effect ── */
+/* ── DOM refs ── */
 const nav = document.getElementById('nav');
+const progressBar = document.getElementById('scrollProgress');
+const fabCall = document.getElementById('fabCall');
+
+/* ── Scroll: progress + nav + FAB ── */
 window.addEventListener('scroll', () => {
-  nav.classList.toggle('scrolled', window.scrollY > 40);
+  const scrolled = window.scrollY;
+  const total = document.documentElement.scrollHeight - window.innerHeight;
+  if (progressBar) progressBar.style.width = `${(scrolled / total) * 100}%`;
+
+  nav.classList.toggle('scrolled', scrolled > 40);
+
+  if (fabCall) {
+    fabCall.style.opacity = scrolled > 300 ? '1' : '0';
+    fabCall.style.pointerEvents = scrolled > 300 ? 'auto' : 'none';
+  }
 }, { passive: true });
 
 /* ── Burger menu ── */

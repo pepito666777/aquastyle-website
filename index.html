@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AquaStyle – Léo Boulland | Plomberie & Carrelage</title>
+  <meta name="description" content="AquaStyle – Spécialiste en plomberie, dépannage urgence, salle de bain clé en main et pose de carrelage à Chartainvilliers (28). Contactez Léo Boulland." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ─── NAVIGATION ─── -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">
+        <span class="logo-drop"></span>
+        <span class="logo-text">Aqua<strong>Style</strong></span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Pourquoi nous</a></li>
+        <li><a href="#contact" class="nav__cta">Nous contacter</a></li>
+      </ul>
+      <button class="nav__burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="bubble b1"></div>
+      <div class="bubble b2"></div>
+      <div class="bubble b3"></div>
+      <div class="bubble b4"></div>
+      <div class="bubble b5"></div>
+      <div class="wave-wrap">
+        <svg class="wave" viewBox="0 0 1440 320" preserveAspectRatio="none">
+          <path fill="rgba(0,180,216,0.12)" d="M0,160L60,170.7C120,181,240,203,360,192C480,181,600,139,720,128C840,117,960,139,1080,154.7C1200,171,1320,181,1380,186.7L1440,192L1440,320L1380,320C1320,320,1200,320,1080,320C960,320,840,320,720,320C600,320,480,320,360,320C240,320,120,320,60,320L0,320Z"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="hero__content">
+      <div class="hero__badge reveal">Artisan certifié · Eure-et-Loir</div>
+      <h1 class="hero__title reveal">
+        Votre expert<br/>
+        <span class="gradient-text">plomberie &amp; carrelage</span><br/>
+        à votre service
+      </h1>
+      <p class="hero__sub reveal">
+        Dépannage urgence, salle de bain clé en main, pose de carrelage<br/>
+        et installation sanitaire — rapide, soigné, garanti.
+      </p>
+      <div class="hero__actions reveal">
+        <a href="tel:0779881859" class="btn btn--primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11.5 19.79 19.79 0 01.12 2.82 2 2 0 012.1 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.18 8.9a16 16 0 006.93 6.93l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          07 79 88 18 59
+        </a>
+        <a href="#contact" class="btn btn--outline">Devis gratuit</a>
+      </div>
+      <div class="hero__stats reveal">
+        <div class="stat">
+          <span class="stat__num" data-target="100">0</span><span>%</span>
+          <span class="stat__label">Satisfaction client</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num" data-target="24">0</span><span>h</span>
+          <span class="stat__label">Dépannage urgence</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num" data-target="10">0</span><span>+</span>
+          <span class="stat__label">Ans d'expérience</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__visual reveal">
+      <div class="card-float">
+        <div class="card-float__icon">
+          <svg viewBox="0 0 64 64" fill="none">
+            <circle cx="32" cy="32" r="32" fill="rgba(0,180,216,0.15)"/>
+            <path d="M32 12C32 12 18 26 18 36a14 14 0 0028 0C46 26 32 12 32 12z" fill="#00b4d8" opacity=".9"/>
+            <path d="M32 22C32 22 24 30 24 36a8 8 0 0016 0C40 30 32 22 32 22z" fill="#ffffff" opacity=".25"/>
+          </svg>
+        </div>
+        <div class="card-float__info">
+          <strong>Léo Boulland</strong>
+          <span>Gérant · AquaStyle</span>
+        </div>
+      </div>
+      <div class="ring ring--1"></div>
+      <div class="ring ring--2"></div>
+      <div class="ring ring--3"></div>
+    </div>
+
+    <a href="#services" class="hero__scroll" aria-label="Défiler vers les services">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ─── URGENCY BANNER ─── -->
+  <div class="urgency-banner">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 3a9 9 0 11-6.93 14.77l1.42-1.42A7 7 0 1013 5V8l4 4-4 4v-3a5 5 0 100 10 5 5 0 000-10V3z"/></svg>
+    <span><strong>Dépannage urgence disponible 7j/7</strong> — Intervention rapide sur Chartainvilliers et alentours</span>
+    <a href="tel:0779881859">Appeler maintenant →</a>
+  </div>
+
+  <!-- ─── SERVICES ─── -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Ce que nous faisons</span>
+        <h2>Nos <span class="gradient-text">services</span></h2>
+        <p>Un seul interlocuteur pour tous vos projets de plomberie et de carrelage.</p>
+      </div>
+
+      <div class="services__grid">
+
+        <div class="service-card reveal" style="--delay:.05s">
+          <div class="service-card__icon" style="--c:#ef4444">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z"/></svg>
+          </div>
+          <h3>Dépannage Urgence</h3>
+          <p>Fuite d'eau, canalisation bouchée, chauffe-eau en panne ? Nous intervenons rapidement pour stopper les dégâts et remettre tout en ordre.</p>
+          <ul class="service-card__list">
+            <li>Intervention 7j/7</li>
+            <li>Diagnostic précis et rapide</li>
+            <li>Devis transparent avant travaux</li>
+          </ul>
+          <a href="#contact" class="service-card__link">Demander une intervention →</a>
+        </div>
+
+        <div class="service-card service-card--featured reveal" style="--delay:.1s">
+          <div class="service-card__badge">Populaire</div>
+          <div class="service-card__icon" style="--c:#00b4d8">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"/></svg>
+          </div>
+          <h3>Salle de Bain Clé en Main</h3>
+          <p>De la conception à la finition, nous transformons votre salle de bain en espace de bien-être. Un seul artisan, zéro stress, résultat premium.</p>
+          <ul class="service-card__list">
+            <li>Conception 3D sur demande</li>
+            <li>Gestion complète du chantier</li>
+            <li>Pose carrelage incluse</li>
+          </ul>
+          <a href="#contact" class="service-card__link">Obtenir un devis →</a>
+        </div>
+
+        <div class="service-card reveal" style="--delay:.15s">
+          <div class="service-card__icon" style="--c:#8b5cf6">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25A2.25 2.25 0 0113.5 8.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z"/></svg>
+          </div>
+          <h3>Pose de Carrelage</h3>
+          <p>Sol, mur, grande surface ou mosaïque — nos poses sont millimétrées. Joints parfaits, surface impeccable, durabilité garantie.</p>
+          <ul class="service-card__list">
+            <li>Tous types de carrelage</li>
+            <li>Pose au sol & aux murs</li>
+            <li>Finitions soignées</li>
+          </ul>
+          <a href="#contact" class="service-card__link">Demander un devis →</a>
+        </div>
+
+        <div class="service-card reveal" style="--delay:.2s">
+          <div class="service-card__icon" style="--c:#10b981">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9.594 3.94c.09-.542.56-.94 1.11-.94h2.593c.55 0 1.02.398 1.11.94l.213 1.281c.063.374.313.686.645.87.074.04.147.083.22.127.324.196.72.257 1.075.124l1.217-.456a1.125 1.125 0 011.37.49l1.296 2.247a1.125 1.125 0 01-.26 1.431l-1.003.827c-.293.24-.438.613-.431.992a6.759 6.759 0 010 .255c-.007.378.138.75.43.99l1.005.828c.424.35.534.954.26 1.43l-1.298 2.247a1.125 1.125 0 01-1.369.491l-1.217-.456c-.355-.133-.75-.072-1.076.124a6.57 6.57 0 01-.22.128c-.331.183-.581.495-.644.869l-.213 1.28c-.09.543-.56.941-1.11.941h-2.594c-.55 0-1.02-.398-1.11-.94l-.213-1.281c-.062-.374-.312-.686-.644-.87a6.52 6.52 0 01-.22-.127c-.325-.196-.72-.257-1.076-.124l-1.217.456a1.125 1.125 0 01-1.369-.49l-1.297-2.247a1.125 1.125 0 01.26-1.431l1.004-.827c.292-.24.437-.613.43-.992a6.932 6.932 0 010-.255c.007-.378-.138-.75-.43-.99l-1.004-.828a1.125 1.125 0 01-.26-1.43l1.297-2.247a1.125 1.125 0 011.37-.491l1.216.456c.356.133.751.072 1.076-.124.072-.044.146-.087.22-.128.332-.183.582-.495.644-.869l.214-1.281z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h3>Installation Sanitaire</h3>
+          <p>Baignoire, douche, lavabo, WC, robinetterie — installation conforme aux normes, propre et durable. Remplacement et rénovation inclus.</p>
+          <ul class="service-card__list">
+            <li>Toutes marques acceptées</li>
+            <li>Conformité normes DTU</li>
+            <li>Garantie travaux</li>
+          </ul>
+          <a href="#contact" class="service-card__link">En savoir plus →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── WHY US ─── -->
+  <section class="why" id="why">
+    <div class="why__bg"></div>
+    <div class="container">
+      <div class="why__grid">
+        <div class="why__left reveal">
+          <span class="section-tag">Pourquoi choisir AquaStyle ?</span>
+          <h2>L'artisanat <span class="gradient-text">haut de gamme</span><br/>à prix juste</h2>
+          <p>Nous sommes convaincus qu'un bon artisan c'est avant tout quelqu'un qui respecte votre maison, votre budget et votre temps.</p>
+          <a href="tel:0779881859" class="btn btn--primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11.5 19.79 19.79 0 01.12 2.82 2 2 0 012.1 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.18 8.9a16 16 0 006.93 6.93l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            Appeler Léo
+          </a>
+        </div>
+        <div class="why__right">
+          <div class="why-item reveal" style="--delay:.05s">
+            <div class="why-item__icon">⚡</div>
+            <div>
+              <h4>Réactivité absolue</h4>
+              <p>Un appel, une réponse. Nous vous rappelons dans l'heure et planifions l'intervention au plus vite.</p>
+            </div>
+          </div>
+          <div class="why-item reveal" style="--delay:.1s">
+            <div class="why-item__icon">🔒</div>
+            <div>
+              <h4>Devis transparent &amp; gratuit</h4>
+              <p>Pas de mauvaises surprises. Le prix fixé avant travaux est le prix final, point.</p>
+            </div>
+          </div>
+          <div class="why-item reveal" style="--delay:.15s">
+            <div class="why-item__icon">✨</div>
+            <div>
+              <h4>Finitions impeccables</h4>
+              <p>Chaque chantier est traité avec le soin qu'on apporterait à notre propre maison.</p>
+            </div>
+          </div>
+          <div class="why-item reveal" style="--delay:.2s">
+            <div class="why-item__icon">🛡️</div>
+            <div>
+              <h4>Garantie décennale</h4>
+              <p>Nos travaux sont couverts. Vous investissez en toute sérénité, nous assumons notre responsabilité.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Parlons de votre projet</span>
+        <h2>Contactez <span class="gradient-text">Léo</span></h2>
+        <p>Devis gratuit sous 24h. Un vrai artisan qui répond, pas un robot.</p>
+      </div>
+
+      <div class="contact__grid">
+
+        <!-- Info cards -->
+        <div class="contact__info reveal">
+          <a href="tel:0779881859" class="info-card info-card--phone">
+            <div class="info-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11.5 19.79 19.79 0 01.12 2.82 2 2 0 012.1 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.18 8.9a16 16 0 006.93 6.93l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div class="info-card__text">
+              <span>Appelez directement</span>
+              <strong>07 79 88 18 59</strong>
+            </div>
+            <div class="info-card__arrow">→</div>
+          </a>
+
+          <a href="mailto:leo.pro.boulland@gmail.com" class="info-card">
+            <div class="info-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="info-card__text">
+              <span>Écrivez-nous</span>
+              <strong>leo.pro.boulland@gmail.com</strong>
+            </div>
+            <div class="info-card__arrow">→</div>
+          </a>
+
+          <div class="info-card info-card--address">
+            <div class="info-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="info-card__text">
+              <span>Notre adresse</span>
+              <strong>10 rue de la Mairie<br/>28130 Chartainvilliers</strong>
+            </div>
+          </div>
+
+          <div class="contact__siret">
+            SIRET : 102 319 845 00016
+          </div>
+        </div>
+
+        <!-- Form -->
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Votre prénom &amp; nom</label>
+              <input type="text" id="name" name="name" placeholder="Jean Dupont" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Téléphone</label>
+              <input type="tel" id="phone" name="phone" placeholder="06 00 00 00 00" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="jean@exemple.fr" required />
+          </div>
+          <div class="form-group">
+            <label for="service">Service souhaité</label>
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Choisir un service…</option>
+              <option>Dépannage Urgence</option>
+              <option>Salle de Bain Clé en Main</option>
+              <option>Pose de Carrelage</option>
+              <option>Installation Sanitaire</option>
+              <option>Autre / Plusieurs services</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Décrivez votre projet</label>
+            <textarea id="message" name="message" rows="4" placeholder="Ex : J'ai une fuite sous l'évier de ma cuisine depuis hier…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Envoyer ma demande
+          </button>
+          <p class="form-note">Réponse garantie sous 24h · Devis gratuit et sans engagement</p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <span class="logo-drop"></span>
+          <span class="logo-text">Aqua<strong>Style</strong></span>
+        </div>
+        <p>Plomberie · Carrelage · Installation Sanitaire<br/>Chartainvilliers (28) et alentours</p>
+        <p class="footer__siret">SIRET : 102 319 845 00016</p>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2025 AquaStyle — Léo Boulland. Tous droits réservés.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
